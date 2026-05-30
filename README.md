@@ -58,7 +58,7 @@ That's it. No GPU required for the prompt optimizer templates. Zero API cost on 
 
 ## Get the full 12-template pack
 
-These 2 templates are the free starter. The full Autoresearch Playbook includes 12 ready-to-run `program.md` templates across 4 categories: Zero-API-Cost, Hybrid, GPU Required, and CI/CD Integration.
+These 2 templates are the free starter. The full Autoresearch Playbook includes 12 ready-to-run `program.md` templates covering acquisition, conversion, and retention optimization — from cold email and landing pages to pricing, onboarding, and referral sequences.
 
 **Free Starter Kit** (email-gated — 2 templates + 5-page quickstart guide):
 [Get the free starter kit →](https://justmattg.gumroad.com/l/xhqayj)
